@@ -1,0 +1,790 @@
+*************************************************************ICONS**************************************************************************
+
+#notification
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M19 13.586V10c0-3.217-2.185-5.927-5.145-6.742C13.562 2.52 12.846 2 12 2s-1.562.52-1.855 1.258C7.185 4.074 5 6.783 5 10v3.586l-1.707 1.707A.996.996 0 0 0 3 16v2a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-2a.996.996 0 0 0-.293-.707L19 13.586zM19 17H5v-.586l1.707-1.707A.996.996 0 0 0 7 14v-4c0-2.757 2.243-5 5-5s5 2.243 5 5v4c0 .266.105.52.293.707L19 16.414V17zm-7 5a2.98 2.98 0 0 0 2.818-2H9.182A2.98 2.98 0 0 0 12 22z"></path></svg>
+
+#buy now shift
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="m13.061 4.939-2.122 2.122L15.879 12l-4.94 4.939 2.122 2.122L20.121 12z"></path><path d="M6.061 19.061 13.121 12l-7.06-7.061-2.122 2.122L8.879 12l-4.94 4.939z"></path></svg>
+
+#home
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="m21.743 12.331-9-10c-.379-.422-1.107-.422-1.486 0l-9 10a.998.998 0 0 0-.17 1.076c.16.361.518.593.913.593h2v7a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-4h4v4a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-7h2a.998.998 0 0 0 .743-1.669z"></path></svg>
+
+#addtocart btn
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M21 4H2v2h2.3l3.521 9.683A2.004 2.004 0 0 0 9.7 17H18v-2H9.7l-.728-2H18c.4 0 .762-.238.919-.606l3-7A.998.998 0 0 0 21 4z"></path><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="16.5" cy="19.5" r="1.5"></circle></svg>
+
+#share 
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M5.5 15a3.51 3.51 0 0 0 2.36-.93l6.26 3.58a3.06 3.06 0 0 0-.12.85 3.53 3.53 0 1 0 1.14-2.57l-6.26-3.58a2.74 2.74 0 0 0 .12-.76l6.15-3.52A3.49 3.49 0 1 0 14 5.5a3.35 3.35 0 0 0 .12.85L8.43 9.6A3.5 3.5 0 1 0 5.5 15zm12 2a1.5 1.5 0 1 1-1.5 1.5 1.5 1.5 0 0 1 1.5-1.5zm0-13A1.5 1.5 0 1 1 16 5.5 1.5 1.5 0 0 1 17.5 4zm-12 6A1.5 1.5 0 1 1 4 11.5 1.5 1.5 0 0 1 5.5 10z"></path></svg>
+
+#money
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M17 6V4H6v2h3.5c1.302 0 2.401.838 2.815 2H6v2h6.315A2.994 2.994 0 0 1 9.5 12H6v2.414L11.586 20h2.828l-6-6H9.5a5.007 5.007 0 0 0 4.898-4H17V8h-2.602a4.933 4.933 0 0 0-.924-2H17z"></path></svg>
+
+
+*******************************************************img slider script*********************************************************************
+<script>
+        const images = ["image1.jpg", "image2.jpg", "image3.jpg"]; // Add image paths
+        let index = 0;
+
+        function changeImage() {
+            const imgElement = document.getElementById("changingImage");
+            imgElement.style.opacity = 0; // Fade out
+
+            setTimeout(() => {
+                index = (index + 1) % images.length;
+                imgElement.src = images[index];
+                imgElement.style.opacity = 1; // Fade in
+            }, 500); // Delay to sync with transition
+        }
+
+        setInterval(changeImage, 1000); // Change every 1 second
+    </script>
+
+
+****************************************************************REMOVE FROM TEMPLATE*******************************************************
+#SEARCH CODE
+<div class="preloader text-white fs-6 text-uppercase overflow-hidden"></div>
+
+  <div class="search-popup">
+    <div class="search-popup-container">
+
+      <form role="search" method="get" class="form-group" action="">
+        <input type="search" id="search-form" class="form-control border-0 border-bottom"
+          placeholder="Type and press enter" value="" name="s" />
+        <button type="submit" class="search-submit border-0 position-absolute bg-white"
+          style="top: 15px;right: 15px;"><svg class="search" width="24" height="24">
+            <use xlink:href="#search"></use>
+          </svg></button>
+      </form>
+
+      <h5 class="cat-list-title">Browse Categories</h5>
+
+      <ul class="cat-list">
+        <li class="cat-list-item">
+          <a href="#" title="Jackets">Jackets</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="T-shirts">T-shirts</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Handbags">Handbags</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Accessories">Accessories</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Cosmetics">Cosmetics</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Dresses">Dresses</a>
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Jumpsuits">Jumpsuits</a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+
+#CART CODE
+<div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart" aria-labelledby="My Cart">
+    <div class="offcanvas-header justify-content-center">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="order-md-last">
+        <h4 class="d-flex justify-content-between align-items-center mb-3">
+          <span class="text-primary">Your cart</span>
+          <span class="badge bg-primary rounded-pill">3</span>
+        </h4>
+        <ul class="list-group mb-3">
+          <li class="list-group-item d-flex justify-content-between lh-sm">
+            <div>
+              <h6 class="my-0">Growers cider</h6>
+              <small class="text-body-secondary">Brief description</small>
+            </div>
+            <span class="text-body-secondary">$12</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between lh-sm">
+            <div>
+              <h6 class="my-0">Fresh grapes</h6>
+              <small class="text-body-secondary">Brief description</small>
+            </div>
+            <span class="text-body-secondary">$8</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between lh-sm">
+            <div>
+              <h6 class="my-0">Heinz tomato ketchup</h6>
+              <small class="text-body-secondary">Brief description</small>
+            </div>
+            <span class="text-body-secondary">$5</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <span>Total (USD)</span>
+            <strong>$20</strong>
+          </li>
+        </ul>
+
+        <button class="w-100 btn btn-primary btn-lg" type="submit">Continue to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+#NAV BAR DROPDOWN LIST AND LIST ITEM
+                 <li class="nav-item dropdown"> 
+                  <a class="nav-link dropdown-toggle active" href="#" id="dropdownHome" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">Home</a>
+                  <ul class="dropdown-menu list-unstyled" aria-labelledby="dropdownHome">
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Home Layout 1</a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Home Layout 2 </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Home Layout 3 </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Home Layout 4 </a>
+                    </li>
+                  </ul>
+                </li>-->
+                <!-- <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="dropdownShop" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">Shop</a>
+                  <ul class="dropdown-menu list-unstyled" aria-labelledby="dropdownShop">
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Sidebar </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Three Column </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Three Column Wide </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Four Column </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Four Column Wide </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Six Column </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Shop Six Column Wide </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Single Product </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Single Product V2 </a>
+                    </li>
+                  </ul>
+                </li> -->
+                <!-- <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="dropdownBlog" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">Blog</a>
+                  <ul class="dropdown-menu list-unstyled" aria-labelledby="dropdownBlog">
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Blog Classic </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Blog Grid with Sidebar </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Blog Grid Four Column </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Blog No Sidebar </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Blog Right Sidebar </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Single Post </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Single Post No Sidebar </a>
+                    </li>
+                  </ul>
+                </li> -->
+                <!-- <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="dropdownPages" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">Pages</a>
+                  <ul class="dropdown-menu list-unstyled" aria-labelledby="dropdownPages">
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">About </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Cart </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Checkout </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Coming Soon </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Contact </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Error Page </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">FAQs </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">My Account </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Order Tracking </a>
+                    </li>
+                    <li>
+                      <a href="index.php" class="dropdown-item item-anchor">Wishlist </a>
+                    </li>
+                  </ul>
+                </li> -->
+                <!-- <li class="nav-item">
+                  <a class="nav-link" href="#">Blog</a>
+                </li> -->
+
+#LOGO SECTION UPPER FOOTER
+
+  <section class="logo-bar py-5 my-5">
+    <div class="container">
+      <div class="row">
+        <div class="logo-content d-flex flex-wrap justify-content-between">
+          <img src="images/logo1.png" alt="logo" class="logo-image img-fluid">
+          <img src="images/logo2.png" alt="logo" class="logo-image img-fluid">
+          <img src="images/logo3.png" alt="logo" class="logo-image img-fluid">
+          <img src="images/logo4.png" alt="logo" class="logo-image img-fluid">
+          <img src="images/logo5.png" alt="logo" class="logo-image img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  #FROM FOOTER QUICK LINKS
+  
+              <li class="menu-item"> 
+                <a href="#" class="item-anchor">Contact Us</a>
+              </li>
+            
+#SEARCH DESIGN CODE
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search</title>
+    <link rel="stylesheet" href="style-search.css">
+</head>
+
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="">
+    <defs>
+      <symbol id="search" viewBox="0 0 24 24">
+        <path fill="currentColor"
+          d="M21.71 20.29L18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a1 1 0 0 0 1.42 0a1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 7-7a7 7 0 0 1-7 7Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="search-popup">
+    <div class="search-popup-container">
+      <form role="search" method="get" class="form-group" action="">
+        <input type="search" id="search-form" class="form-control border-0 border-bottom"
+          placeholder="Type and press enter" value="" name="s" />
+        <button type="submit" name="submit" class="search-submit border-0 position-absolute bg-white" style="top: 15px; right: 15px;">
+          <svg class="search" width="24" height="24">
+            <use xlink:href="#search"></use>
+          </svg>
+        </button>
+      </form>
+
+      <h2 class="cat-list-title">Browse Categories</h2>
+      <ul class="cat-list">
+        <li class="cat-list-item">
+          <a href="#" title="Jackets">Jackets</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="T-shirts">T-shirts</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Handbags">Handbags</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Accessories">Accessories</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Cosmetics">Cosmetics</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Dresses">Dresses</a> /
+        </li>
+        <li class="cat-list-item">
+          <a href="#" title="Jumpsuits">Jumpsuits</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <script>
+        const searchInput = document.getElementById("search-form");
+        const searchTerms = ["Jackets", "T-shirts", "Handbags", "Accessories", "Cosmetics", "Dresses", "Jumpsuits"];
+        let index = 0;
+
+        function startRotation() {
+            setInterval(() => {
+                searchInput.placeholder = Search for ${searchTerms[index]};
+                index = (index + 1) % searchTerms.length;
+            }, 1000);
+        }
+        window.onload = startRotation;
+    </script>
+</body>
+</html>
+
+<?php
+    session_start();
+    include("Connection.php");
+    if(isset($_POST['submit']))
+    {
+        $search="select * from store where name='$_POST[name]'";
+        $r=mysqli_query($conn,$search);
+
+        $count=mysqli_num_rows($r);
+        
+        if($count<=0)
+            echo"record is not found";
+        else
+        {
+            echo"<table class='table container bg-dark text-white'>";
+            echo"<tr>";
+                echo "<tr><th>id</th><th>image</th><th>name</th><th>description</th><th>qty</th><th>price</th><th>status</th></tr>";
+            echo"</tr>";
+            foreach($r as $x)
+            {
+                echo "<tr>";
+                echo "<td>$row[pid]</td>";
+                echo "<td><img height='70px' width='70px' class='i rounded-pill' style='border:dark; border: width 2px; border-style:solid' src='$row[image]'></td>";
+                echo "<td>$row[name]</td>";
+                echo "<td>$row[description]</td>";
+                echo "<td>$row[qty]</td>";
+                echo "<td>$row[price]</td>";
+                echo "<td>$row[status]</td>";
+              
+            } 
+            echo"</table>";
+        }
+    }
+?>
+
+
+
+
+
+
+
+
+
+
+
+<?php 
+session_start();
+include 'connection.php';
+
+if (!isset($_SESSION["user_id"])) {
+    header("location:login.php");
+    exit;
+}
+
+$user_id = $_SESSION["user_id"];
+
+// ✅ Remove product from cart
+if (isset($_GET['remove_id'])) {
+    $remove_id = intval($_GET['remove_id']);
+    mysqli_query($conn, "DELETE FROM CART WHERE id = $remove_id");
+    exit;
+}
+
+// ✅ Fetch cart items
+$result = mysqli_query($conn, "SELECT * FROM CART WHERE user_id = $user_id");
+
+if (!$result) {
+    die("Error fetching cart items: " . mysqli_error($conn));
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .quantity-controls button {
+            width: 30px;
+            height: 30px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .quantity-controls button:hover {
+            background-color: #e0e0e0;
+        }
+
+        .alert-success {
+            color: green;
+            font-size: 16px;
+            padding: 5px;
+            margin-bottom: 10px;
+            border: 1px solid green;
+            border-radius: 4px;
+            background-color: #d4edda;
+        }
+
+        .table img {
+            max-width: 80px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ✅ Breadcrumb -->
+<div class="breadcrumb">
+    <div class="container">
+        <div class="breadcrumb-inner">
+            <ul class="list-inline list-unstyled">
+                <li><a href="index.php">Back to home</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="shopping-cart">
+        <div class="col-md-12 col-sm-12 shopping-cart-table">
+            <div class="table-responsive">
+
+                <!-- ✅ Success Message -->
+                <div id="cart-message" class="alert-success" style="display: none;"></div>
+
+                <!-- ✅ Form for updating cart -->
+                <form id="cart-form">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Product Name</th>
+                                <th>Description</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                                <th>Total Amount</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php while ($product = mysqli_fetch_assoc($result)): ?>
+                                <tr>
+                                    <td>
+                                        <img src="<?= $product['image'] ?>" alt="Product">
+                                    </td>
+                                    <td><?= $product['name'] ?></td>
+                                    <td><?= $product['description'] ?></td>
+                                    <td>
+                                        <div class="quantity-controls">
+                                            <button type="button" onclick="updateQuantity(<?= $product['id'] ?>, -1)">−</button>
+                                            <span id="quantity-<?= $product['id'] ?>"><?= $product['quantity'] ?></span>
+                                            <button type="button" onclick="updateQuantity(<?= $product['id'] ?>, 1)">+</button>
+                                            <input type="hidden" name="quantity[<?= $product['id'] ?>]" id="input-quantity-<?= $product['id'] ?>" value="<?= $product['quantity'] ?>">
+                                        </div>
+                                    </td>
+                                    <td><?= $product['price'] ?></td>
+                                    <td id="total-<?= $product['id'] ?>"><?= $product['tot_amt'] ?></td>
+                                    <td>
+                                        <a href="javascript:void(0);" onclick="removeFromCart(<?= $product['id'] ?>)" class="btn bg-danger text-light">Remove</a>
+                                    </td>
+                                </tr>
+                            <?php endwhile; ?>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="7">
+                                    <a href="store.php" class="btn btn-primary">Continue Shopping</a>
+                                    <button type="button" class="btn btn-primary pull-right" onclick="updateCart()">Update Cart</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="7">
+                                    <a href="place_order.php" class="btn btn-primary pull-right">Buy Now</a>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ✅ JS for Updating Quantity & Cart -->
+<script>
+function updateQuantity(productId, change) {
+    let quantityElement = document.getElementById('quantity-' + productId);
+    let inputElement = document.getElementById('input-quantity-' + productId);
+    let totalElement = document.getElementById('total-' + productId);
+
+    let currentQuantity = parseInt(quantityElement.innerText);
+    let price = parseFloat(totalElement.innerText) / currentQuantity;
+
+    let newQuantity = currentQuantity + change;
+    if (newQuantity > 0) {
+        quantityElement.innerText = newQuantity;
+        inputElement.value = newQuantity;
+        totalElement.innerText = (price * newQuantity).toFixed(2);
+    }
+}
+
+function updateCart() {
+    let formData = new FormData(document.getElementById('cart-form'));
+
+    fetch('update_cart.php', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('cart-message').innerText = data;
+        document.getElementById('cart-message').style.display = 'block';
+        setTimeout(() => {
+            document.getElementById('cart-message').style.display = 'none';
+        }, 2000);
+    });
+}
+
+function removeFromCart(productId) {
+    if (confirm('Are you sure you want to remove this product from the cart?')) {
+        fetch(`cart.php?remove_id=${productId}`, { method: 'GET' })
+        .then(() => {
+            window.location.reload(); // Reload page after removal
+        });
+    }
+}
+</script>
+
+</body>
+</html>
+
+
+
+<?php 
+session_start();
+include 'connection.php';
+
+if(!isset($_SESSION["user_id"])){
+    header("location:login.php");
+} else {
+    $user_id = $_SESSION["user_id"];
+    $select = "SELECT * FROM CART WHERE user_id = $user_id";
+    $result = mysqli_query($conn, $select);
+}
+?>
+
+<?php
+if (isset($_SESSION['cart_message'])) {
+    echo "<div class='alert alert-success'>{$_SESSION['cart_message']}</div>";
+    unset($_SESSION['cart_message']); 
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .quantity-controls button {
+            width: 30px;
+            height: 30px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .quantity-controls button:hover {
+            background-color: #e0e0e0;
+        }
+
+        .table img {
+            max-width: 80px;
+            height: auto;
+        }
+
+        .alert-success {
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="breadcrumb">
+    <div class="container">
+        <div class="breadcrumb-inner">
+            <ul class="list-inline list-unstyled">
+                <li><a href="index.php">Back to home</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="shopping-cart">
+        <div class="col-md-12 col-sm-12 shopping-cart-table">
+            <div class="table-responsive">
+                <form id="cart-form" action="update_cart.php" method="POST">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Product Name</th>
+                                <th>Description</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                                <th>Total Amount</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php while ($product = mysqli_fetch_assoc($result)): ?>
+                                <tr id="row-<?= $product['id'] ?>">
+                                    <td>
+                                        <img src="<?= $product['image'] ?>" alt="Product">
+                                    </td>
+                                    <td><?= $product['name'] ?></td>
+                                    <td><?= $product['description'] ?></td>
+                                    <td>
+                                        <div class="quantity-controls">
+                                            <button type="button" onclick="updateQuantity(<?= $product['id'] ?>, -1)">−</button>
+                                            <span id="quantity-<?= $product['id'] ?>"><?= $product['quantity'] ?></span>
+                                            <button type="button" onclick="updateQuantity(<?= $product['id'] ?>, 1)">+</button>
+                                            
+                                            <input type="hidden" name="quantity[<?= $product['id'] ?>]" id="input-quantity-<?= $product['id'] ?>" value="<?= $product['quantity'] ?>">
+                                        </div>
+                                    </td>
+                                    <td><?= $product['price'] ?></td>
+                                    <td id="total-<?= $product['id'] ?>"><?= $product['tot_amt'] ?></td>
+                                    <td>
+                                        <a href="javascript:void(0);" onclick="confirmRemoval(<?= $product['id'] ?>)" class="btn bg-danger text-light">Remove</a>
+                                    </td>
+                                </tr>
+                            <?php endwhile; ?>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="7">
+                                    <a href="store.php" class="btn btn-primary">Continue Shopping</a>
+                                    <button type="button" class="btn btn-primary pull-right" onclick="confirmUpdate()">Update Cart</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="7">
+                                    <a href="javascript:void(0);" class="btn btn-primary pull-right" onclick="showCODMessage()">Buy Now</a>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function updateQuantity(productId, change) {
+        let quantityElement = document.getElementById('quantity-' + productId);
+        let inputElement = document.getElementById('input-quantity-' + productId);
+        let totalElement = document.getElementById('total-' + productId);
+
+        let currentQuantity = parseInt(quantityElement.innerText);
+        let price = parseFloat(totalElement.innerText) / currentQuantity;
+
+        let newQuantity = currentQuantity + change;
+
+        if (newQuantity > 0) {
+            quantityElement.innerText = newQuantity;
+            inputElement.value = newQuantity;
+            totalElement.innerText = (price * newQuantity).toFixed(2);
+        }
+    }
+
+    function confirmRemoval(productId) {
+        if (confirm("Are you sure you want to remove this product from the cart?")) {
+            window.location.href = `remove_cart.php?id=${productId}`;
+        }
+    }
+
+    function confirmUpdate() {
+        if (confirm("Are you sure you want to update the cart?")) {
+            document.getElementById('cart-form').submit();
+        }
+    }
+
+    function showCODMessage() {
+        alert("Cash on Delivery");
+    }
+</script>
+
+</body>
+</html>
